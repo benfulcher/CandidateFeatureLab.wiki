@@ -1,4 +1,4 @@
-Quick adaptation of [`nsamdf_nonlinear_measure`](https://github.com/benfulcher/nonlinearity_measure) into two features:
+Quick adaptation of [`nsamdf_nonlinear_measure`](https://github.com/tolgaozkurt/nonlinearity_measure) -- (minor syntax edits [here](https://github.com/benfulcher/nonlinearity_measure)) into two features:
 
 ```matlab
 nsamdf_nonlinear_measure(x,1,14,0.5,1,7,false)     nsamdf_1_14_05_1_7
