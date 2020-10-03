@@ -40,7 +40,7 @@ TS_FeatureFeatureScatter(loadedData,[871,7704],false)
 TS_FeatureFeatureScatter(loadedData,[88,7704],false)
 ```
 
-The euclidean distance of stretched-out line segments of the time series:
+The (complexity measure): euclidean distance of stretched-out line segments of the time series (proposed by [Batista et al.](https://doi.org/10.1007/s10618-013-0312-3)):
 
 ![](img/nsamdf_z_CID.png)
 
