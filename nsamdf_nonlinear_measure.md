@@ -14,12 +14,12 @@ nsamdf_z_1_14_05_1_7.L    nsamdf_z_1_14_05_1_7_L     nonlinear
 
 ### Raw: `nsamdf_1_14_05_1_7_L`
 
-The first feature, `nsamdf_1_14_05_1_7_L`, is strongly biased by spread-related measures.
-E.g., with `standard_deviation` (log scale):
+The first feature, `nsamdf_1_14_05_1_7_L` (input time series are NOT _z_-scored), is mostly measuring spread.
+E.g., scatter with `standard_deviation` (log scale):
 
-![](img/nsamdf_std.png)
+![](img/nsamdf_raw_std.png)
 
-There are a family of similar ones:
+There are a family of similar ones (`MD_rawHRVmeas_SD1` is the most similar, Spearman's rho = 0.99):
 
 ![](img/nsamdf_raw_pairwise.png)
 
