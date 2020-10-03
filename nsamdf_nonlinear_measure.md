@@ -33,7 +33,7 @@ This one is very similar to a range of features:
 
 ![](img/nsamdf_z_scatters.png)
 
-A couple of simple to interpret ones:
+A couple of simple-to-interpret ones:
 
 ```matlab
 TS_FeatureFeatureScatter(loadedData,[871,7704],false)
